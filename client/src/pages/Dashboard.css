@@ -1,0 +1,88 @@
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a55, #6e44ff); /* Double Color Gradient */
+  color: white;
+  padding: 20px;
+  position: fixed;
+  height: 100vh;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+  border-right: 2px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px); /* Glass Effect */
+}
+
+/* Sidebar Logo */
+.sidebar h2 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #ffcc00;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Sidebar Menu */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  display: block;
+  padding: 12px 18px;
+  border-radius: 8px;
+  transition: 0.3s ease-in-out;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+}
+
+.sidebar ul li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(5px);
+}
+
+/* Logout Button (Red) */
+.logout {
+  background: linear-gradient(135deg, #ff4d4d, #cc0000) !important;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.logout a {
+  color: white !important;
+  display: block;
+  padding: 12px;
+}
+
+.logout:hover {
+  background: linear-gradient(135deg, #cc0000, #990000) !important;
+  transform: scale(1.05);
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 270px;
+  padding: 40px;
+  flex-grow: 1;
+  color: #333;
+}
+
+.main-content h1 {
+  font-size: 28px;
+  color: #29293d;
+}
+
+.main-content p {
+  font-size: 16px;
+  color: #666;
+}

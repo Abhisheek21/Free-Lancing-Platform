@@ -1,0 +1,39 @@
+/* Header Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #007bff;
+  padding: 15px 20px;
+  color: white;
+}
+
+/* Logo Styling */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Navigation Styling */
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+/* Fully Transparent Buttons */
+.transparent-btn {
+  background: none;  /* No background */
+  border: none;  /* No border */
+  color: white;  /* White text */
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;  /* No underline */
+  padding: 5px 10px;
+  transition: color 0.3s ease-in-out;
+}
+
+/* Hover Effect */
+.transparent-btn:hover {
+  color: #ffeb3b;  /* Changes text color to yellow on hover */
+}

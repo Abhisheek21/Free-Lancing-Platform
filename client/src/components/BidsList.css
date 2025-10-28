@@ -1,0 +1,26 @@
+.bid-list-container {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fff;
+  }
+  
+  .bid-list-container h3 {
+    margin-bottom: 10px;
+  }
+  
+  .bid-list-container ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .bid-list-container li {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+  }
+  
+  .bid-list-container p {
+    margin: 5px 0;
+  }
+  

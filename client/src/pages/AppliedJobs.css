@@ -1,0 +1,85 @@
+.applied-jobs-container {
+    padding: 20px;
+    background: #f9f9f9;
+    min-height: 100vh;
+}
+
+.applied-jobs-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.applied-jobs-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+.applied-job-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.applied-job-card:hover {
+    transform: scale(1.02);
+}
+
+.applied-job-card h3 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.applied-job-card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Status Colors */
+.status.pending {
+    color: orange;
+}
+
+.status.under {
+    color: blue;
+}
+
+.status.accepted {
+    color: green;
+}
+
+.status.rejected {
+    color: red;
+}
+
+.withdraw-btn {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+    font-weight: bold;
+}
+
+.withdraw-btn:hover {
+    background: #c9302c;
+}
+
+.no-jobs {
+    text-align: center;
+    font-size: 18px;
+    color: #777;
+}

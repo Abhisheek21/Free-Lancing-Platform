@@ -1,0 +1,20 @@
+.project-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+.project-details {
+  flex: 3;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Ensures Sidebar Stays Dark */
+.sidebar {
+  background: #2c3e50 !important; /* Forces dark background */
+  color: white !important;
+}
